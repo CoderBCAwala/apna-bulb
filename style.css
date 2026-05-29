@@ -1,0 +1,15 @@
+.bulb {
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    border: 2px solid black;
+    align-items: center;
+    margin-left: 15px;
+}
+button{
+    color: black;
+    background-color: rgb(37, 189, 37);
+    align-items: center;
+    margin-top:  50px;
+    margin-left: 80px;
+}
